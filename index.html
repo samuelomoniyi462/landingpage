@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EasyPowerHub - Nigeria's Premier Solar Energy Solutions</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet">
+  <style>
+    /* Base Styles */
+    :root {
+      --primary-green: #2a9d8f;
+      --secondary-green: #8ac926;
+      --solar-yellow: #f9c74f;
+      --sky-blue: #3a86ff;
+      --dark-blue: #264653;
+      --light-gray: #f8f9fa;
+      --medium-gray: #e9ecef;
+      --dark-gray: #343a40;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      line-height: 1.6;
+      color: var(--dark-gray);
+      background-color: var(--white);
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--solar-yellow);
+      color: var(--dark-blue);
+      padding: 0.9rem 2.2rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn:hover {
+      background-color: var(--secondary-green);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 2px solid var(--solar-yellow);
+      color: var(--dark-blue);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--solar-yellow);
+    }
+
+    section {
+      padding: 5rem 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+      color: var(--dark-blue);
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background-color: var(--solar-yellow);
+    }
+
+    /* Header Styles */
+    header {
+      background-color: var(--white);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 1.5rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0;
+      color: var(--dark-blue);
+    }
+
+    .logo span {
+      color: var(--solar-yellow);
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-menu li {
+      margin-left: 2rem;
+    }
+
+    .nav-menu a {
+      text-decoration: none;
+      color: var(--dark-gray);
+      font-weight: 500;
+      transition: color 0.3s ease;
+      font-size: 1rem;
+    }
+
+    .nav-menu a:hover {
+      color: var(--primary-green);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      font-size: 1.5rem;
+      background: none;
+      border: none;
+      color: var(--dark-blue);
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(38, 70, 83, 0.85), rgba(38, 70, 83, 0.85)), url('https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&auto=format&fit=crop&w=1800&q=80');
+      background-size: cover;
+      background-position: center;
+      color: var(--white);
+      text-align: center;
+      padding: 10rem 0 6rem;
+      margin-top: 0;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .hero h2 {
+      font-size: 2.8rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2.5rem;
+      opacity: 0.9;
+    }
+
+    /* About Section */
+    .about {
+      background-color: var(--white);
+    }
+
+    .about-content {
+      display: flex;
+      align-items: center;
+      gap: 4rem;
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-image {
+      flex: 1;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Services Section */
+    .services {
+      background-color: var(--light-gray);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .service-card {
+      background-color: var(--white);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .service-image {
+      height: 200px;
+      overflow: hidden;
+    }
+
+    .service-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .service-card:hover .service-image img {
+      transform: scale(1.05);
+    }
+
+    .service-info {
+      padding: 1.8rem;
+    }
+
+    .service-info h3 {
+      color: var(--dark-blue);
+      font-size: 1.3rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .service-info p {
+      color: var(--dark-gray);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Benefits Section */
+    .benefits {
+      background-color: var(--white);
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .benefit-card {
+      text-align: center;
+      padding: 2.5rem 2rem;
+      border-radius: 8px;
+      background-color: var(--light-gray);
+      transition: transform 0.3s ease;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .benefit-icon {
+      font-size: 2.8rem;
+      color: var(--primary-green);
+      margin-bottom: 1.5rem;
+    }
+
+    .benefit-card h3 {
+      color: var(--dark-blue);
+      font-size: 1.3rem;
+    }
+
+    /* Case Studies Section */
+    .case-studies {
+      background-color: var(--light-gray);
+    }
+
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .case-card {
+      background-color: var(--white);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .case-image {
+      height: 220px;
+      overflow: hidden;
+    }
+
+    .case-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .case-info {
+      padding: 1.8rem;
+    }
+
+    .case-info h3 {
+      color: var(--dark-blue);
+      font-size: 1.3rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .case-info p {
+      color: var(--dark-gray);
+      font-size: 0.95rem;
+      margin-bottom: 1.2rem;
+    }
+
+    /* Testimonials Section */
+    .testimonials {
+      background: linear-gradient(rgba(42, 157, 143, 0.9), rgba(42, 157, 143, 0.9)), url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1800&q=80');
+      background-size: cover;
+      background-position: center;
+      color: var(--white);
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .testimonial-card {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 2.2rem;
+      border-radius: 8px;
+      backdrop-filter: blur(5px);
+    }
+
+    .testimonial-text {
+      font-style: italic;
+      margin-bottom: 1.8rem;
+      position: relative;
+    }
+
+    .testimonial-text::before {
+      content: " ";
+      font-size: 4rem;
+      color: rgba(255, 255, 255, 0.2);
+      position: absolute;
+      top: -1.5rem;
+      left: -1rem;
+      font-family: sans-serif;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+    }
+
+    .author-image {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-right: 1.2rem;
+      border: 3px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .author-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .author-info h4 {
+      margin-bottom: 0.3rem;
+      color: var(--white);
+    }
+
+    .author-info p {
+      margin-bottom: 0;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    /* Pricing Section */
+    .pricing {
+      background-color: var(--white);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .pricing-card {
+      background-color: var(--light-gray);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease;
+      position: relative;
+    }
+
+    .pricing-card.featured {
+      transform: scale(1.05);
+      border: 2px solid var(--solar-yellow);
+      z-index: 1;
+    }
+
+    .pricing-card.featured::before {
+      content: 'MOST POPULAR';
+      position: absolute;
+      top: 0;
+      right: 0;
+      background-color: var(--solar-yellow);
+      color: var(--dark-blue);
+      padding: 0.5rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border-bottom-left-radius: 8px;
+    }
+
+    .pricing-header {
+      background-color: var(--dark-blue);
+      color: var(--white);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .pricing-header h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .price {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 0;
+    }
+
+    .price span {
+      font-size: 1rem;
+      font-weight: 400;
+    }
+
+    .pricing-features {
+      padding: 2rem;
+    }
+
+    .pricing-features ul {
+      list-style: none;
+      margin-bottom: 2rem;
+    }
+
+    .pricing-features li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--medium-gray);
+    }
+
+    .pricing-features li:last-child {
+      border-bottom: none;
+    }
+
+    .pricing-features li::before {
+      content: "✓";
+      color: var(--primary-green);
+      font-weight: bold;
+      margin-right: 0.5rem;
+    }
+
+    .pricing-cta {
+      padding: 0 2rem 2rem;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--dark-blue);
+      color: var(--white);
+      padding: 5rem 0 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-column h3 {
+      color: var(--white);
+      margin-bottom: 1.8rem;
+      position: relative;
+    }
+
+    .footer-column h3::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 40px;
+      height: 3px;
+      background-color: var(--solar-yellow);
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.8rem;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--solar-yellow);
+    }
+
+    .contact-info {
+      list-style: none;
+    }
+
+    .contact-info li {
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+    }
+
+    .contact-info i {
+      margin-right: 0.8rem;
+      color: var(--solar-yellow);
+      width: 20px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .social-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      color: var(--white);
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .social-links a:hover {
+      background-color: var(--solar-yellow);
+      color: var(--dark-blue);
+      transform: translateY(-3px);
+    }
+
+    .newsletter-form {
+      margin-top: 1.5rem;
+    }
+
+    .newsletter-form input {
+      width: 100%;
+      padding: 0.9rem;
+      border: none;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+      outline: none;
+    }
+
+    .newsletter-form button {
+      width: 100%;
+      background-color: var(--solar-yellow);
+      color: var(--dark-blue);
+      border: none;
+      padding: 0.9rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+
+    .newsletter-form button:hover {
+      background-color: var(--secondary-green);
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 992px) {
+      .about-content {
+        flex-direction: column;
+      }
+
+      .about-image {
+        order: -1;
+        margin-bottom: 2rem;
+      }
+
+      .pricing-card.featured {
+        transform: scale(1);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        position: fixed;
+        top: 72px;
+        left: -100%;
+        flex-direction: column;
+        background-color: var(--white);
+        width: 80%;
+        height: 100vh;
+        box-shadow: 5px 0 10px rgba(0, 0, 0, 0.1);
+        padding: 2rem;
+        transition: left 0.3s ease;
+      }
+
+      .nav-menu.active {
+        left: 0;
+      }
+
+      .nav-menu li {
+        margin: 1.5rem 0;
+      }
+
+      .mobile-menu-btn {
+        display: block;
+      }
+
+      .hero h2 {
+        font-size: 2.2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container container">
+      <div class="logo">
+        <h1>Easy<span>Power</span>Hub</h1>
+      </div>
+      <button class="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#cases">Case Studies</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <h2>Solar Energy Solutions for a Brighter Nigeria</h2>
+        <p>EasyPowerHub provides affordable, reliable solar power solutions to homes and businesses across Nigeria,
+          helping you break free from unreliable electricity and high energy costs.</p>
+        <a href="#pricing" class="btn">Shop Solar Products Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title">Our Mission</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>EasyPowerHub was founded in Lagos with a clear vision: to empower Nigerians with reliable, affordable solar
+            energy solutions. We understand the challenges of unstable electricity and high energy costs, and we're
+            committed to providing sustainable alternatives.</p>
+          <p>Our team of Nigerian energy experts combines local knowledge with international solar technology to deliver
+            solutions specifically designed for our climate and energy needs. We're proud to be at the forefront of
+            Nigeria's renewable energy revolution.</p>
+          <p>Every day, we're helping homeowners and small businesses gain energy independence, reduce their electricity
+            costs, and contribute to a cleaner environment through solar power.</p>
+          <a href="#services" class="btn btn-outline">Our Services</a>
+        </div>
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1627483298235-f305bacdaf0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+            alt="EasyPowerHub Solar Installation">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title">Our Products & Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-image">
+            <img
+              src="https://images.unsplash.com/photo-1597221864516-cec57c6b5dcc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Solar Panels">
+          </div>
+          <div class="service-info">
+            <h3>Solar Panel Installation</h3>
+            <p>High-efficiency solar panels designed for Nigeria's climate, providing reliable electricity for your home
+              or business.</p>
+            <a href="#" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-image">
+            <img
+              src="https://images.unsplash.com/photo-1601049541286-261807d4b15e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Battery Storage">
+          </div>
+          <div class="service-info">
+            <h3>Battery Storage Systems</h3>
+            <p>Store solar energy for use at night or during outages with our reliable battery storage solutions.</p>
+            <a href="#" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-image">
+            <img
+              src="https://images.unsplash.com/photo-1569163139394-de44aa9a21bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Maintenance Services">
+          </div>
+          <div class="service-info">
+            <h3>Maintenance Packages</h3>
+            <p>Keep your solar system running at peak efficiency with our comprehensive maintenance services.</p>
+            <a href="#" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="benefits" id="benefits">
+    <div class="container">
+      <h2 class="section-title">Why Choose EasyPowerHub</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-money-bill-wave"></i>
+          </div>
+          <h3>Cost-Effective</h3>
+          <p>Significantly reduce your electricity bills with our affordable solar solutions designed for Nigerian
+            budgets.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-sun"></i>
+          </div>
+          <h3>Designed for Nigeria</h3>
+          <p>Our systems are specifically engineered for Nigeria's climate and energy requirements.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Reliable Technology</h3>
+          <p>We use only top-quality components with proven performance in challenging conditions.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-tools"></i>
+          </div>
+          <h3>Local Expertise</h3>
+          <p>Our Nigerian technicians understand local installation challenges and requirements.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <h3>Quality Guarantee</h3>
+          <p>All our products come with comprehensive warranties and after-sales support.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-hand-holding-heart"></i>
+          </div>
+          <h3>Environmental Impact</h3>
+          <p>Reduce your carbon footprint while enjoying reliable, clean energy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies Section -->
+  <section class="case-studies" id="cases">
+    <div class="container">
+      <h2 class="section-title">Successful Projects</h2>
+      <div class="cases-grid">
+        <div class="case-card">
+          <div class="case-image">
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Lagos Home Installation">
+          </div>
+          <div class="case-info">
+            <h3>Lagos Family Home</h3>
+            <p>Complete solar system installation for a 4-bedroom home in Ikeja, providing 24/7 power and eliminating
+              generator dependence.</p>
+            <a href="#" class="btn btn-outline">Read Case Study</a>
+          </div>
+        </div>
+
+        <div class="case-card">
+          <div class="case-image">
+            <img
+              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Abuja Business Installation">
+          </div>
+          <div class="case-info">
+            <h3>Abuja Business Center</h3>
+            <p>Commercial solar solution for a busy office complex, reducing operational costs by 60% and providing
+              uninterrupted power.</p>
+            <a href="#" class="btn btn-outline">Read Case Study</a>
+          </div>
+        </div>
+
+        <div class="case-card">
+          <div class="case-image">
+            <img
+              src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Ibadan School Project">
+          </div>
+          <div class="case-info">
+            <h3>Ibadan Primary School</h3>
+            <p>Solar electrification project for a rural school, enabling evening classes and computer-based learning.
+            </p>
+            <a href="#" class="btn btn-outline">Read Case Study</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2 class="section-title">Customer Success Stories</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-text">
+            <p>"Since installing EasyPowerHub's solar system, my business has saved over ₦120,000 monthly on generator
+              fuel. The power reliability has also improved our productivity significantly."</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-image">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                alt="Chinedu Okeke">
+            </div>
+            <div class="author-info">
+              <h4>Chinedu Okeke</h4>
+              <p>Business Owner, Lagos</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-text">
+            <p>"We've had no power issues since our installation. The best part is that the system pays for itself with
+              the savings on fuel and electricity bills. Highly recommend EasyPowerHub!"</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-image">
+              <img
+                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                alt="Amina Yusuf">
+            </div>
+            <div class="author-info">
+              <h4>Amina Yusuf</h4>
+              <p>Homeowner, Abuja</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-text">
+            <p>"The installation team was professional and efficient. They explained everything clearly and the
+              after-sales support has been exceptional. It's great to have power even during outages."</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-image">
+              <img
+                src="https://images.unsplash.com/photo-1552058544-f2b08422138a?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                alt="Tunde Adewale">
+            </div>
+            <div class="author-info">
+              <h4>Tunde Adewale</h4>
+              <p>Teacher, Ibadan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <h2 class="section-title">Solar Solutions Packages</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Starter Home</h3>
+            <div class="price">₦850,000<span></span></div>
+            <p>Basic solar solution for small homes</p>
+          </div>
+          <div class="pricing-features">
+            <ul>
+              <li>4 Solar Panels (1.2kW)</li>
+              <li>2 Batteries Storage</li>
+              <li>2kVA Hybrid Inverter</li>
+              <li>Power for lighting & electronics</li>
+              <li>Basic installation</li>
+              <li>1 Year Warranty</li>
+            </ul>
+          </div>
+          <div class="pricing-cta">
+            <a href="#contact" class="btn">Get Started</a>
+          </div>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="pricing-header">
+            <h3>Family Home</h3>
+            <div class="price">₦1,850,000<span></span></div>
+            <p>Most popular for Nigerian families</p>
+          </div>
+          <div class="pricing-features">
+            <ul>
+              <li>8 Solar Panels (2.4kW)</li>
+              <li>4 Batteries Storage</li>
+              <li>3.5kVA Hybrid Inverter</li>
+              <li>Power for entire home</li>
+              <li>Professional installation</li>
+              <li>3 Years Warranty</li>
+            </ul>
+          </div>
+          <div class="pricing-cta">
+            <a href="#contact" class="btn">Get Started</a>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Small Business</h3>
+            <div class="price">₦3,500,000<span></span></div>
+            <p>Complete solution for businesses</p>
+          </div>
+          <div class="pricing-features">
+            <ul>
+              <li>16 Solar Panels (4.8kW)</li>
+              <li>8 Batteries Storage</li>
+              <li>5kVA Hybrid Inverter</li>
+              <li>Power for office equipment</li>
+              <li>Commercial installation</li>
+              <li>5 Years Warranty</li>
+            </ul>
+          </div>
+          <div class="pricing-cta">
+            <a href="#contact" class="btn">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h3>EasyPowerHub</h3>
+          <p>Nigeria's leading provider of solar energy solutions, helping homes and businesses achieve energy
+            independence.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#cases">Case Studies</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact Us</h3>
+          <ul class="contact-info">
+            <li><i class="fas fa-map-marker-alt"></i> 24 Solar Avenue, Victoria Island, Lagos</li>
+            <li><i class="fas fa-phone"></i> +234 801 234 5678</li>
+            <li><i class="fas fa-envelope"></i> info@easypowerhub.com</li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Newsletter</h3>
+          <p>Subscribe to our newsletter for updates on solar technology, special offers, and energy tips.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>&copy; 2023 EasyPowerHub. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const navMenu = document.querySelector('.nav-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    // Close mobile menu when clicking on a link
+    const navLinks = document.querySelectorAll('.nav-menu a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
